@@ -1,5 +1,3 @@
-# 🏫 Sistema Escolar
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,55:35156b,100:813dd1&text=Sistema%20Escolar&fontColor=ffffff&fontSize=42&fontAlignY=40&desc=Desenvolvimento%20Web%20%7C%20Java%20%7C%20Spring%20Boot&descAlignY=62&descSize=16" width="100%" alt="Sistema Escolar"/>
 </p>
